@@ -1,0 +1,5 @@
+Estimator,ATE
+"NN Match (1:1), inverse variance distance on FFS quartiles",7.038463157894707
+"NN Match (1:1), Mahalanobis distance on FFS quartiles",7.038463157894707
+IPW (propensity from FFS quartiles),-264.84337712933313
+Linear regression (FFS quartile dummies + interactions),-6.671043232876159
